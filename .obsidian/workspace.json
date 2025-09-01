@@ -1,0 +1,338 @@
+{
+  "main": {
+    "id": "1dfa1366483db7d2",
+    "type": "split",
+    "children": [
+      {
+        "id": "02dbf0a0d847c448",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e909a387d872bda6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Myndhre Omnicon/Lexicon/Pronuciation Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Pronuciation Guide"
+            }
+          },
+          {
+            "id": "7a4f7ab1a79015d7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "An Overview of Myndhre/The Star System.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Star System"
+            }
+          },
+          {
+            "id": "79c6bd61a314dbb1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "An Overview of Myndhre/The Planet.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "The Planet"
+            }
+          },
+          {
+            "id": "ba437260f44c909c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Myndhre Omnicon/Horologicon/Master Timeline.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Master Timeline"
+            }
+          },
+          {
+            "id": "3a4e6c703cd08330",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "An Overview of Myndhre/Evolutionary Tree.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Evolutionary Tree"
+            }
+          },
+          {
+            "id": "08bdf30e74457b78",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "000 - Noetics Primer/Sensys Codification.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Sensys Codification"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "86f93f9e6323324f",
+    "type": "split",
+    "children": [
+      {
+        "id": "c90a246b70012793",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9c0b79e67222ce29",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a0af069c0a38771e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "chronosys",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "73b3a33b21a19ea6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5322e081e5ce808b",
+    "type": "split",
+    "children": [
+      {
+        "id": "3cd6b0941d2f8880",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e37d966d58ec48eb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "README.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for README"
+            }
+          },
+          {
+            "id": "eedbf70b348114b4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "README.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from README"
+            }
+          },
+          {
+            "id": "243171d1f792878b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "72b6600cfb6757e2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-kanban:Create new board": false
+    }
+  },
+  "active": "08bdf30e74457b78",
+  "lastOpenFiles": [
+    "Lateen Sail.md",
+    "An Overview of Myndhre/The Planet.md",
+    "Chat Offloads/~$om a previous conversation with another instance.docx",
+    "Myndhre Omnicon/Biologicon/Regions/Tathshar Region (South West)/Yanamandara West Region/Eshri.pdf",
+    "Myndhre Omnicon/Biologicon/Regions/Tathshar Region (South West)/Tathshar Demesnes.md",
+    "Myndhre Omnicon/Biologicon/Regions/Tathshar Region (South West)/Pythdari.md",
+    "Myndhre Omnicon/Biologicon/Regions/Høldorm Region (North East)/Verdara/Ederesh Canyon DALL·E 2024-11-07 11.23.09 - A dramatic view of Ederesh Canyon, located between 0-10° N latitude in a semi-arid, subtropical climate. The canyon is deep with steep, rugged walls m.webp",
+    "Myndhre Omnicon/Biologicon/Regions/Høldorm Region (North East)/Verdara/Edresh River and Canyon.md",
+    "Pasted image 20250618141541.png",
+    "An Overview of Myndhre/Evolutionary Tree.md",
+    "Excalidraw/Evolutionary Tree.md",
+    "Myndhre Omnicon/Geographicon/Maps/Myndhre East Hemisphere-MODS.afdesign~lock~",
+    "Excalidraw/Untitled.md",
+    "Myndhre Omnicon/Horologicon/Master Timeline.md",
+    "Myndhre Omnicon/Lexicon/Random Word List.md",
+    "output/Master Timeline.md",
+    "Excalidraw/Drawing 2025-03-07 09.16.45.excalidraw.md",
+    "Z_Miscellanicon/Kurshan Hominin Taxonomy.md",
+    "Myndhre Omnicon/Geographicon/Symrhel Supercontinent/Geologic History/Myndhre Geologic History.md",
+    "output/Pythdari.md",
+    "Myndhre Omnicon/Horologicon/The Daruax Impact (66 Ma).md",
+    "Myndhre Omnicon/Theologicon/Ythrisism.md",
+    "Myndhre Omnicon/Cosmicon/The Sheryhar System/The Moons/The Moons.md",
+    "Myndhre Omnicon/Myndhre_mentions_list.md",
+    "Myndhre Omnicon/Geographicon/Locations/Dentonveld Academy.md",
+    "Temp/Qhalaaran Terms.md",
+    "An Overview of Myndhre/The Star System.md",
+    "Myndhre Omnicon/Geographicon/Chuhala/House Nerul.md",
+    "Myndhre Omnicon/Horologicon/~$Whrun2024.xlsx",
+    "Myndhre Omnicon/Geographicon/Maps/Myndhre Equi.afdesign~lock~",
+    "Books Era/Lateen Sail/Lateen Sail.md",
+    "Myndhre Omnicon/Geographicon/Chuhala/Chuhalan Flora and Fauna.md",
+    "Myndhre Omnicon/Geographicon/Chuhala/**THE CHUHALAN SYSTEMIC COLLAPSE MODEL**.md",
+    "Myndhre Omnicon/Geographicon/Chuhala/~$yn of Chuhala.docx",
+    "000 - Noetics Primer/~$Myndhrematics.xlsx",
+    "Myndhre Omnicon/Geographicon/Chuhala/~$Chuhala.xlsx",
+    "Agkhaath Zhalshóm.png",
+    "Myndhre Omnicon/Geographicon/Myndhre Geologic History.pdf",
+    "Myndhre Omnicon/Geographicon/Maps/Aledendra, Talmatagwa.afdesign~lock~",
+    "Myndhre Omnicon/Geographicon/Chuhala/Nerul Family copy.png",
+    "Myndhre Omnicon/Geographicon/Chuhala/Fasi-Jasu Relationships.svg",
+    "Myndhre Omnicon/Geographicon/Chuhala/Fasi-Daru Relationships.png",
+    "Myndhre Omnicon/Geographicon/Chuhala/Nerul Family (1).png",
+    "Badge of The Wide Eye.png",
+    "Myndhre Omnicon/Geographicon/Chuhala/Nerul Family.png",
+    "Chuhala/Chuhala Tower Elevation-Simple.png",
+    "Myndhre Omnicon/Geographicon/Locations/Asenthan Union/Moodboard.canvas"
+  ]
+}

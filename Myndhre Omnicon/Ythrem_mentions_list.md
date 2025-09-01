@@ -1,0 +1,16 @@
+- Sodalicon/Covenant, The.md
+- Theologicon/Ythrisism.md
+- Biologicon/Trophics.md
+- Esotericon/Ythretics-Psychomagics/Exiology/Extrumentality.md
+- Esotericon/Ythretics-Psychomagics/Ythretics Timeline.md
+- Esotericon/Ythretics-Psychomagics/Suffusion and Infusion.md
+- Esotericon/Ythretics-Psychomagics/Ythretics.md
+- Esotericon/Noetics/Environmental Influence on Sensys in Kursha-Qhalaara.md
+- Esotericon/Noetics/Prismatic Irises.md
+- Cosmicon/The Sheryhar System/The Moons/The Moons.md
+- Cosmicon/The Sheryhar System/Planet Myndhre.md
+- Cosmicon/_Map Compendicon.md
+- Geographicon/Locations/Dentonveld Academy.md
+- Geographicon/Geology and Tectonics (03012025).md
+- Geographicon/Symrhel Supercontinent/Geologic History/Myndhre Geologic History.md
+- Lexicon/Kurshai/Qhalaarans.md

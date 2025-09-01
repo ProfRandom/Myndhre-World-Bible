@@ -1,0 +1,115 @@
+{
+  "cascadeColors": true,
+  "colorBackground": false,
+  "palette": [
+    {
+      "id": "jqd4OIjecD2aggMuaCSbP",
+      "name": "Summer Sky",
+      "value": "#99c0ff"
+    },
+    {
+      "id": "pcA4FKjsFcgTk9gcsTe5r",
+      "name": "Cornsilk",
+      "value": "#fbffbd"
+    },
+    {
+      "id": "n7zAl4KJ14Wnfzz-I_JJ0",
+      "name": "Pink",
+      "value": "#ffd6f8"
+    },
+    {
+      "id": "nosfHFw6au7_-BpCG8Nd0",
+      "name": "Spring",
+      "value": "#c2ffd6"
+    },
+    {
+      "id": "8qPkS4Z7JlUnipKgrEsNp",
+      "name": "Seawater",
+      "value": "#a8fff9"
+    },
+    {
+      "id": "3egs6WQxjw7EPiNWW_Xaq",
+      "name": "Brass",
+      "value": "#ffdb8f"
+    },
+    {
+      "id": "5PNXQ2V-69gOWDgMXEWfe",
+      "name": "Cherryblossom",
+      "value": "#ff9494"
+    }
+  ],
+  "fileColors": [
+    {
+      "path": "000 - Noetics Primer/DEPRECATED/Old Noetics Overview (FOR REFERENCE AND UPDATING ONLY).md",
+      "color": "5PNXQ2V-69gOWDgMXEWfe"
+    },
+    {
+      "path": "DEPRECATED",
+      "color": "5PNXQ2V-69gOWDgMXEWfe"
+    },
+    {
+      "path": "000 - Noetics Primer/Birth of Ythretics.md",
+      "color": "8qPkS4Z7JlUnipKgrEsNp"
+    },
+    {
+      "path": "000 - Noetics Primer/Ythracite Crystals.png",
+      "color": "8qPkS4Z7JlUnipKgrEsNp"
+    },
+    {
+      "path": "000 - Noetics Primer/Sensyl_Probability_Calculation_Guide.md",
+      "color": "pcA4FKjsFcgTk9gcsTe5r"
+    },
+    {
+      "path": "000 - Noetics Primer/Noecline Physiology and Sensyl Genetics.md",
+      "color": "pcA4FKjsFcgTk9gcsTe5r"
+    },
+    {
+      "path": "000 - Noetics Primer/Monolobar Noetocline Anomaly.md",
+      "color": "pcA4FKjsFcgTk9gcsTe5r"
+    },
+    {
+      "path": "000 - Noetics Primer/Noetic_Uncertainty_Principle.md",
+      "color": "pcA4FKjsFcgTk9gcsTe5r"
+    },
+    {
+      "path": "DEPRECATED/DEPRECATEDNoetic Equavalence_Model.md",
+      "color": "pcA4FKjsFcgTk9gcsTe5r"
+    },
+    {
+      "path": "000 - Noetics Primer/Testing Ythrem Polarity.md",
+      "color": "8qPkS4Z7JlUnipKgrEsNp"
+    },
+    {
+      "path": "000 - Noetics Primer/Ythrem.md",
+      "color": "8qPkS4Z7JlUnipKgrEsNp"
+    },
+    {
+      "path": "000 - Noetics Primer/Geometric Mapping of Noetic Domains.md",
+      "color": "8qPkS4Z7JlUnipKgrEsNp"
+    },
+    {
+      "path": "000 - Noetics Primer/Ythrem Polarity Scale.md",
+      "color": "8qPkS4Z7JlUnipKgrEsNp"
+    },
+    {
+      "path": "000 - Noetics Primer/Valentics Nomenclature.md",
+      "color": "pcA4FKjsFcgTk9gcsTe5r"
+    },
+    {
+      "path": "000 - Noetics Primer/Ythrem_Ore_Nomenclature.md",
+      "color": "8qPkS4Z7JlUnipKgrEsNp"
+    },
+    {
+      "path": "000 - Noetics Primer/Sensys Codification.md",
+      "color": "pcA4FKjsFcgTk9gcsTe5r"
+    },
+    {
+      "path": "Sidebar Module — Retrograde Rotation and Axial Tilt (ε > 90°).md",
+      "color": "3egs6WQxjw7EPiNWW_Xaq"
+    },
+    {
+      "path": "Modules/009 - Module 9 — Sidebars/Sidebar — Estimating Planetary Magnetospheres.md",
+      "color": "3egs6WQxjw7EPiNWW_Xaq"
+    }
+  ]
+}

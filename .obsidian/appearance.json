@@ -1,0 +1,12 @@
+{
+  "textFontFamily": "",
+  "enabledCssSnippets": [
+    "bold-override",
+    "custom-table-borders",
+    "Colorful_Headers-Expanded"
+  ],
+  "baseFontSize": 12,
+  "interfaceFontFamily": "Inter",
+  "cssTheme": "",
+  "monospaceFontFamily": "IBM Plex Mono"
+}

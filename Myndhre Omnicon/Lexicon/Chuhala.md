@@ -1,0 +1,67 @@
+
+- **Agryv**, (to pronounce): recall of a Jasu from the Council by their House
+- **Aithrex**: “Improper”; not qualified to be Jasu
+- **Aithro**: “Proper”; qualified to be Jasu
+- **Ajo**: _frais_ in rhinile form
+- **Ama**: tabacile form of the _ughe_ mushroom, itself, lacking the hallucinogenic effects of _whei_.
+- **Bao**: drink made from the _ughe-frais_ symbiote, having the effects of strong hallucinations and euphoria.
+- **B'itay**: combines the meanings of "thanks," "gratitude," "respect," "value," etc. 
+- **Casting**: attempt by a kadar (rented Pathau male) to impregnate a Vema female.
+- **Chugla**: a cigar; when used by itself in reference to a cigar of tola; other uses: whei-chugla, ama-chugla.
+- **Chugl**: a cigarette; when used by itself in reference to a cigarette of tola; other uses: whei-chugl, ama-chugl.
+- **Chystru**: Ryska/Rysket filament processors.
+- **Daru**\[-Jasu\]: the Senior member from each House of the Jasu Council; “senior” refers to tenure on the Council, not the chronological age of the Councilor. 
+- **Dewbasin**: a rock formation that collects condensation during the desert nights; _aquiferstone_.
+- **Droz**: lichen wine.
+- **Dryste**: a hybrid of _droz_ and _glyste_ wines
+- **Eythai**: meyatu-led group meditation sessions.
+- **Fasi**\[-Jasu\]: the Junior member from each House of the Jasu Council; “junior” refers to tenure on the Council, not the chronological age of the Councilor.
+- **Fevei**: _ughe-frais_ in rhinile form (snorted or snuffed).
+- **Fopash (Glowworm Beer)**: beer made from glowworms; not drunk much, itself, is it largely used as a preparatory step in the fermentation of _glyste_ (glowworm wine).
+- **Frais**: a bacterium which secretes a chemical inducing strong hallucinations in humans and animals, found almost exclusively in symbiosis with the _ughe_ mushroom.
+- **Gaiku**: coffee.
+- **Gai**: Narcotic drink made from _ughe_ mushroom alone, lacking the hallucinogenic effects of _bao_.
+- **Gethai**: Chuhalans who specialize in harvesting mirrorstone.
+- **Ghyranashi**: festival of remembrance.
+- **Glyste**:  wine made by fermenting _fopash_ (Glowworm Beer).
+- **Goda**: moss ale.
+- **Jaisna**: a fiberglass-like, thick, panel material made from the compressed filaments of the _Ryska_ insect
+- **Jaisni**: thin, flexible _jaisna_ sheets made from the thinner filaments of the _Rysket_ insect.
+- **Jasu**: Major House(s); sing. and pl.
+- **Jylzynwurm**: an insect whose filament is collected and woven into a silk-like fabric called _jylzyn_.
+- **Kadis**: the practice of “renting” a Pathau individual to provide genetic diversity within the Vema Echelon by either fathering or bearing a child to a Vema mate; kadar (m); kaden (f).
+- **Klektai**: insect breeders and farmers.
+- **Klenta**: minor House; pl. _Klentai_
+- **Klomát**: “married-in”
+- **Klywech**: fungus whiskey
+- **Koistre**:  common area of the Suva Tier.
+- **Lushtrai**: vishwa installers and maintainers
+- **Magiba**: record-keepers.
+- **Maisl**:  "to be of the proper gender to fill a vacant Fasi seat"
+- **Meditorium**: a private space for meditation and contemplation; pl. meditoria
+- **mewi**: root flour bread.
+- **Meyatu**: “spiritual guides” (priests/priestesses)
+- **Mirrorstone**: a porous rock formation inhabited by microorganisms that secreted a sunlight-deflecting substance that hardened into a highly polished mirror surface on the stone, these could be harvested and the mirrored portions used to catch and direct sunlight into the excavation working areas (and later living spaces).
+- **Rektyr**: Superior Cleric; title of the leader of the Meiatu
+- **Rudaht**:  a concrete make from a gypsum and lime mixture infused with shredded Ryska/Rysket filament
+- **Ryska**: a mega insect which exudes a filament which can be collected and compressed into _jaisna_ panels.
+- **Rysket**: a smaller relative of the Ryska, whose filament is thinner and can be pressed into flexible _jaisni_ sheets.
+- **Smeta**: lichen brew.
+- **Steiv**: _ughe-frais_ in masticile form (chewed).
+- **Strebra**: worm brandy; various types, distilled from jylzynwurm and other species.
+- **Synekal**: a “special interest group” within the Jasu Council; pl. _synekala_
+- **Tiil**: a smoking pipe; when used by itself in reference to a pipe of tola; other uses: whei-tiil, ama-tiil.
+- **Tola**: tobacco, consumed by _chugl_, _chugla_, _tiil_, and _vodru_ methods.
+- **Traith**: _ughe_ in rhinile form.
+- **Trypla**: spirits distilled from insects.
+- **Tvaak**: an adhesive rendered from the secretions of the _tvalto_ insect. 
+- **Tvalto**: insect whose secretions yields _tvaak_ when boiled down.
+- **Ughe**: Mushroom which when consumed induces profound narcotic effects in humans and animals; often grows in symbiosis with _frais_.
+- **Ulu**: _frais_ in masticile form (chewed).
+- **Uthym**: “of the blood”; born into the family, rather than married-in.
+- **Vishwa**: mirrorstone arrays used for collecting and directing sunlight into the interior of the Tower.
+- **Vodru**: a hookah or bong; when used by itself in reference to a hookah or bong of tola; other uses: whei-vodru, ama-vodru.
+- **Whei**: smoked hallucinogenic and narcotic form of the _ughe-frais_ symbiote.
+- **Ýesne**: formal process for ejection of a Fasi or Daru by the Jasu Council.
+
+- [[Sayings and Slogans]]

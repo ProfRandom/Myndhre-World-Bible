@@ -1,0 +1,231 @@
+{
+  "main": {
+    "id": "8e4c8da0505c02de",
+    "type": "split",
+    "children": [
+      {
+        "id": "82ffead3d772f36c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "21fcb0c3e2139a33",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Background/Culture/Ẏuqtal Life Ages.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ẏuqtal Life Ages"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "71e8aea88f0fb62a",
+    "type": "split",
+    "children": [
+      {
+        "id": "039540d1a266fbb1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "17e42e10e5672fd7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "Whrune",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ffdba9b60826d7b4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "f48bd32881bb2de0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 297.5004348754883
+  },
+  "right": {
+    "id": "da0ae684e31fde61",
+    "type": "split",
+    "children": [
+      {
+        "id": "502aa0f64feea6bc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dd70578dd9353051",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Geography/Maps/Whrune Regional Map.jpg",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Whrune Regional Map"
+            }
+          },
+          {
+            "id": "775b952a4f2c6c26",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Background/The Planet Whrune/Galactic Arms.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Galactic Arms"
+            }
+          },
+          {
+            "id": "a315d987a45c2bba",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "135331fa2e4ac053",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Background/Systems/Technolevels/Technolevel 15 — Cosmic Expansion.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Technolevel 15 — Cosmic Expansion"
+            }
+          },
+          {
+            "id": "b011ed161358f5d4",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "markdown-importer:Open format converter": false,
+      "cmdr:Save current file": false
+    }
+  },
+  "active": "f48bd32881bb2de0",
+  "lastOpenFiles": [
+    "Religions/Ythrisism.md",
+    "Background/The Planet Whrune/The Moons/The Moons.md",
+    "Races/North East/Skorians.md",
+    "Archive/Sensys.md",
+    "Calendars/Qhalaran Calendar.md",
+    "Background/The Planet Whrune/Planet Myndhre.md",
+    "Races/Southeasterners/Pithdari.md",
+    "Noetics/Overview.md",
+    "Races/Westerners/Mynuwans and Eshri.md",
+    "Races/Central/Memekan.md",
+    "Background/Map Collection.md",
+    "Ithretics-Psychomagics/Ithrem.md",
+    "Races/Southerners/Sudarans/Hodori.md",
+    "Archive/Enstruments and Extruments (Implements).md",
+    "Organizations/Covenant, The.md",
+    "Races/Northerners/Arek.md",
+    "2024-10-20.md",
+    "2024-10-06.md",
+    "Glossary/Pronuciation Guide.md",
+    "Senendran Language.md",
+    "Characters/Asenthan Union/Rise of Capitalism.md",
+    "Noetics/Graphics/Iris, Benithrem.png",
+    "Geography/Maps/Whrun Major Labels.afdesign~tmp~",
+    "Geography/Maps/Whrun East Hemisphere.afdesign~lock~",
+    "Geography/Maps/Whrune Regional Map.jpg",
+    "Geography/Maps/Whrune Regional Map.jpg.jpg",
+    "Geography/Maps/Whrun Major Labels.afdesign~lock~",
+    "Geography/Maps/Whrune East Hemi Ortho.png",
+    "Geography/Maps/Whrune Earth II Full.png",
+    "Geography/Maps/Whrun Inner Sea detail map.jpeg",
+    "Geography/Maps/Whrune Equi Full.png",
+    "Geography/Maps/Whrune East Hemisphere.jpg",
+    "Geography/Maps/Whrune East Hemisphere Labeled.png",
+    "Geography/Maps/Qhalara.png",
+    "Maps/Whrun Inner Sea Region.afdesign~lock~",
+    "Geography/Maps/Whrun Major Mountain Country and SeaLabels.afdesign",
+    "Geography/Maps/Whrun City Labels.afdesign",
+    "Geography/Maps/Whrun Major Labels.afdesign",
+    "Geography/Maps/Whrun Inner Sea Region.afdesign",
+    "Maps/Whrune Regional Map.jpg.sb-ecb03a40-ueB2nM",
+    "Geography/Maps/202409 Whrune Title and Legend Overlay.afdesign",
+    "Races/Southwestern/Yanamandara/Rashara and Ganara.md",
+    "Races/Westerners/Cross-Section.md",
+    "Untitled 1.canvas",
+    "Noetics/Environmental Influence on Sensys in Kursha-Qhalaara.md",
+    "Characters/Asenthan Union/Moodboard.canvas",
+    "Temp/Zhaar's Influence on Kurshan Society.md",
+    "Temp/Qhalaran Student Studies.md",
+    "Technolevels/Technolevels.canvas"
+  ]
+}

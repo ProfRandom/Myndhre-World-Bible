@@ -1,0 +1,32 @@
+cat > .gitignore << 'EOF'
+# === Myndhre World Bible .gitignore ===
+
+# System cruft
+.DS_Store
+Thumbs.db
+
+# Exports & heavy artifacts
+*.pdf
+*.zip
+*.docx
+*.xlsx
+*.epub
+*.html
+
+# Graphics & design assets (use Dropbox for backup)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.afdesign
+*.afphoto
+
+# Temporary + backup files
+*.tmp
+*.swp
+*~
+
+# === Notes ===
+# Markdown (*.md) are the SOURCE — always tracked.
+!*.md
+EOF

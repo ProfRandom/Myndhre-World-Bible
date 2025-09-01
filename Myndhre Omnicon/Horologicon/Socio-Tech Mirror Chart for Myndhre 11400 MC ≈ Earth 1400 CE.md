@@ -1,0 +1,17 @@
+## **Socio-Tech Mirror Chart: Myndhre 11400 MC ≈ Earth 1400 CE**
+
+| **Myndhrean Region**           | **Earth 1400 CE Analog**                  | **Notes on Alignment**                                                                                                               |
+| ------------------------------ | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| **Asenthan Union (Meydara)**   | _Renaissance Italy_ / _Precolonial India_ | A dynastic union of culturally advanced, economically powerful polities on the cusp of philosophical and technological revolution.   |
+| **Shendara / Verdara**         | _Amazon Basin / Congo kingdoms_           | Rich in natural resources and cultural depth, but largely self-contained; little incentive for outward trade.                        |
+| **Talmatagwa Archipelago**     | _Caribbean / Polynesia_                   | Maritime, insular, culturally diverse; may possess advanced navigation without large-scale imperial ambition.                        |
+| **Tethlamesh / Nedramesh**     | _Persia / Anatolia_                       | Crossroads cultures with strong traditions, situated between innovation and tradition.                                               |
+| **Kaldevar / Kynth**           | _Balkans / Central Europe_                | Politically fractured but strategically vital; potential flashpoints as new tech shifts balance.                                     |
+| **Char / Alvadan / Kursha**    | _Arabian Peninsula / North Africa_        | Dominant in coastal trade; intermediaries in economic flow; interested in gatekeeping rather than innovating.                        |
+| **La’Haras, Alvadani Ports**   | _Venetian Republic / Genoa_               | Maritime oligarchies with entrenched power; focused on controlling trade chokepoints.                                                |
+| **Sudara (Jodor + Hodor)**     | _North American Plains / Steppe Empires_  | Climatologically harsh, but culturally dynamic; largely land-based societies with latent potential.                                  |
+| **Meruweni (Western Symrhel)** | _Ming China_ / _Swahili Coast_            | Powerful, technologically ahead, but culturally inward — not expansionist. Controlling key innovations (lateen sail) as gatekeepers. |
+| **Eastern Alnara / Osara**     | _Zagros/Taurus / Hindu Kush_              | Rugged, semi-isolated, but home to strategic passes and sacred sites.                                                                |
+| **Enmara / Seméasha / Esemyr** | _Equatorial Pacific cultures_             | Balanced between localized development and slow cultural diffusion via maritime links.                                               |
+| **Peluthyr Mountains**         | _Andean Highlands / Rocky Mountains_      | Isolated centers of philosophical development or spiritual retreat.                                                                  |
+| **Tanara / South Masara**      | _Northern Australia / Indonesia_          | Culturally rich, overlooked by larger empires; potentially home to esoteric traditions.                                              |

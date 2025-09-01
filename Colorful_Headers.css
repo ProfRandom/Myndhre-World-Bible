@@ -1,0 +1,60 @@
+/*
+  Colorful_Headers_LivePreviewOnly_Georgia.css
+
+  Applies header and emphasis styling ONLY to Live Preview (.cm-s-obsidian)
+  Does NOT affect Reading View or PDF exports.
+  Use this snippet when you want vibrant editing visuals without export contamination.
+*/
+
+/* Inline Title Overrides (editor only) */
+body {
+  --inline-title-color: Peru !important;
+  --inline-title-font: "Georgia", serif !important;
+  --inline-title-size: 22pt;
+  --inline-title-weight: bold;
+}
+
+/* Bold text in Live Preview */
+.cm-s-obsidian span.cm-strong {
+  color: SkyBlue !important;
+  font-weight: bold !important;
+}
+
+/* Italic text in Live Preview */
+.cm-s-obsidian span.cm-em {
+  color: MediumSpringGreen !important;
+  font-style: italic !important;
+}
+
+/* Bold + Italic in Live Preview */
+.cm-s-obsidian span.cm-strong.cm-em {
+  color: SandyBrown !important;
+  font-weight: bold !important;
+  font-style: italic !important;
+}
+
+/* Header Font and Color (Live Preview) */
+.cm-s-obsidian .cm-header-1 {
+  font-family: "Georgia", serif !important;
+  color: gold !important;
+}
+.cm-s-obsidian .cm-header-2 {
+  font-family: "Georgia", serif !important;
+  color: DarkSeaGreen !important;
+}
+.cm-s-obsidian .cm-header-3 {
+  font-family: "Georgia", serif !important;
+  color: SkyBlue !important;
+}
+.cm-s-obsidian .cm-header-4 {
+  font-family: "Georgia", serif !important;
+  color: Salmon !important;
+}
+.cm-s-obsidian .cm-header-5 {
+  font-family: "Georgia", serif !important;
+  color: RosyBrown !important;
+}
+.cm-s-obsidian .cm-header-6 {
+  font-family: "Georgia", serif !important;
+  color: PeachPuff !important;
+}

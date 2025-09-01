@@ -1,0 +1,218 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ScappleDocument ID="AB1277BA-8BB2-464F-BE2D-2D301BD79E29" Version="1.2">
+   <Notes>
+      <Note FontSize="12" Width="174.007" ID="0" Position="505.1,413.8">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Marys Asenthys (née Tareff)
+High Queen
+44a; Duchess of Syrovaal</String>
+         <ConnectedNoteIDs>3, 5, 7-8, 16</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="168.359" ID="1" Position="1139.5,411.3">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Amara Asenthys
+Archduchess
+35a; younger sister of Marys</String>
+         <ConnectedNoteIDs>16</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="177.734" ID="2" Position="946.5,410.7">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Alden Asenthys
+Archduke
+38a; younger brother of Marys</String>
+         <ConnectedNoteIDs>16</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="189.844" ID="3" Position="712.2,409.8">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Aric Thalassar of Nedramesh †
+High Prince Consort
+Husband of Marys</String>
+         <ConnectedNoteIDs>0</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="189.844" ID="4" Position="279.4,410.7">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Elana Asenthys
+Archduchess of Merewald
+50a; Elder sister of Marys</String>
+         <ConnectedNoteIDs>16</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="189.844" ID="5" Position="329.4,518.3">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Galen Asenthys
+High Prince
+26a; son of Marys</String>
+         <ConnectedNoteIDs>0</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="195.551" ID="6" Position="39.3,409.1">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Lyron Asenthys
+Duke of Velwyth
+40a; Paternal Cousin of Marys</String>
+         <ConnectedNoteIDs>19</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="218.067" ID="7" Position="727.0,529.4">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Shellys Asenthys
+High Princess
+(future Queen Consort of Kaldevar)
+16a; daughter of Marys</String>
+         <ConnectedNoteIDs>0</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="139.453" ID="8" Position="530.1,526.3">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Thalia Asenthys
+High Princess
+22a; daughter of Marys</String>
+         <ConnectedNoteIDs>0</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="108.203" ID="16" Position="523.1,208.1">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Daarek Asenthys
+High King</String>
+         <ConnectedNoteIDs>0-2, 4, 17, 22</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="180.023" ID="17" Position="723.2,216.1">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Marysa Asenthys (née Tareff)</String>
+         <ConnectedNoteIDs>16, 24</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="102.734" ID="19" Position="287.1,208.8">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Rurús Asenthys
+Duke of Velwyth</String>
+         <ConnectedNoteIDs>6, 22</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="175.622" ID="21" Position="577.3,75.8">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Felys Asenthys (née Wresh)</String>
+         <ConnectedNoteIDs>22</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="103.516" ID="22" Position="403.4,76.0">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Velaar Asenthys</String>
+         <ConnectedNoteIDs>16, 19, 21</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="76.9531" ID="24" Position="865.0,74.2">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Grent Tareff</String>
+         <ConnectedNoteIDs>17, 25</ConnectedNoteIDs>
+      </Note>
+      <Note FontSize="12" Width="51.1719" ID="25" Position="983.8,73.2">
+         <Appearance>
+            <Alignment>Left</Alignment>
+            <Border Weight="0" Style="Rounded"/>
+         </Appearance>
+         <String>Mother</String>
+         <ConnectedNoteIDs>24</ConnectedNoteIDs>
+      </Note>
+   </Notes>
+   <BackgroundShapes>
+      <Shape Height="53.125" Width="397.305" ID="18" Position="514.5,199.5" Faded="No" Shadow="No" Sticky="No">
+         <Appearance>
+            <Border Weight="1" Style="Rounded"/>
+         </Appearance>
+      </Shape>
+      <Shape Height="43.875" Width="361.857" ID="20" Position="392.4,64.1" Faded="No" Shadow="No" Sticky="No">
+         <Appearance>
+            <Border Weight="1" Style="Rounded"/>
+         </Appearance>
+      </Shape>
+      <Shape Height="43.875" Width="192.578" ID="23" Position="854.1,62.3" Faded="No" Shadow="No" Sticky="No">
+         <Appearance>
+            <Border Weight="1" Style="Rounded"/>
+         </Appearance>
+      </Shape>
+      <Shape Height="76.6563" Width="418.819" ID="9" Position="494.2,398.9" Faded="No" Shadow="No" Sticky="No">
+         <Appearance>
+            <Border Weight="1" Style="Rounded"/>
+         </Appearance>
+      </Shape>
+   </BackgroundShapes>
+   <AutoFit>1-2, 8, 16, 18-19, 22, 24-25</AutoFit>
+   <NoteStyles>
+      <Style AffectSticky="No" Name="Bubble (Blue)" AffectAlignment="No" AffectTextColor="No" AffectSize="No" AffectNoteBody="Yes" ID="C5202C32-4AF0-4BCC-B102-2F564F45EF3E" AffectFontStyle="No" AffectFade="No">
+         <BorderThickness>1</BorderThickness>
+         <BorderColor>0.668971 0.810269 0.895079</BorderColor>
+         <FillColor>0.743297 0.900298 0.994537</FillColor>
+      </Style>
+      <Style AffectSticky="No" Name="Bubble (Red)" AffectAlignment="No" AffectTextColor="No" AffectSize="No" AffectNoteBody="Yes" ID="3F5EB7E5-7256-4825-9DAC-DC84650733C1" AffectFontStyle="No" AffectFade="No">
+         <BorderThickness>1</BorderThickness>
+         <BorderColor>0.894545 0.707759 0.715892</BorderColor>
+         <FillColor>0.993942 0.786389 0.795438</FillColor>
+      </Style>
+      <Style AffectSticky="No" Name="Bubble (Pink)" AffectAlignment="No" AffectTextColor="No" AffectSize="No" AffectNoteBody="Yes" ID="D2E992FC-A3FB-4091-9331-94F10FFD0D68" AffectFontStyle="No" AffectFade="No">
+         <BorderThickness>1</BorderThickness>
+         <BorderColor>0.894545 0.707759 0.715892</BorderColor>
+         <FillColor>0.98912 0.814084 1.0</FillColor>
+      </Style>
+      <Style AffectSticky="No" Name="Bubble (Yellow)" AffectAlignment="No" AffectTextColor="No" AffectSize="No" AffectNoteBody="Yes" ID="7DF3B86D-0668-4506-BE35-CC587BD96B87" AffectFontStyle="No" AffectFade="No">
+         <BorderThickness>1</BorderThickness>
+         <BorderColor>0.877745 0.828275 0.562127</BorderColor>
+         <FillColor>0.97528 0.920302 0.624582</FillColor>
+      </Style>
+      <Style AffectSticky="No" Name="Bubble (Green)" AffectAlignment="No" AffectTextColor="No" AffectSize="No" AffectNoteBody="Yes" ID="A859DF5B-01E5-4E5F-80E9-953E4C9ED122" AffectFontStyle="No" AffectFade="No">
+         <BorderThickness>1</BorderThickness>
+         <BorderColor>0.669413 0.885237 0.56701</BorderColor>
+         <FillColor>0.743786 0.983612 0.629999</FillColor>
+      </Style>
+      <Style AffectSticky="No" Name="Title Text" AffectAlignment="Yes" AffectTextColor="No" AffectSize="No" AffectNoteBody="No" ID="3C856101-72EC-42F6-9320-16938A3ADC5F" AffectFontStyle="Yes" AffectFade="No">
+         <IsBold>Yes</IsBold>
+         <FontSize>28.0</FontSize>
+      </Style>
+      <Style AffectSticky="No" Name="Red Text" AffectAlignment="No" AffectTextColor="Yes" AffectSize="No" AffectNoteBody="No" ID="A671790B-DAC8-49CE-AFC9-A3619DF85A76" AffectFontStyle="No" AffectFade="No">
+         <TextColor>0.985946 0.0 0.026947</TextColor>
+      </Style>
+   </NoteStyles>
+   <UISettings>
+      <BackgroundColor>1.0 0.988373 0.949905</BackgroundColor>
+      <DefaultFont>Arial</DefaultFont>
+      <DefaultTextColor/>
+      <NoteXPadding>8.00</NoteXPadding>
+   </UISettings>
+   <PrintSettings RightMargin="12.000000" PaperType="na-letter" ScaleFactor="1.000000" HorizontallyCentered="Yes" HorizontalPagination="Clip" BottomMargin="12.000000" PagesAcross="1" PaperSize="-1.000000,-1.000000" TopMargin="12.000000" VerticallyCentered="Yes" LeftMargin="12.000000" Orientation="Portrait" VerticalPagination="Auto" PagesDown="1" Collates="Yes"/>
+</ScappleDocument>

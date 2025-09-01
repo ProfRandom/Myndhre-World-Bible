@@ -1,0 +1,1 @@
+![[Ederesh Canyon DALL·E 2024-11-07 11.23.09 - A dramatic view of Ederesh Canyon, located between 0-10° N latitude in a semi-arid, subtropical climate. The canyon is deep with steep, rugged walls m.webp]]
