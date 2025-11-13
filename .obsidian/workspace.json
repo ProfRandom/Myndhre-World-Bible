@@ -113,7 +113,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "000 - Noetics Primer/Sensys Codification.md",
+                "file": "Myndhre Omnicon/Cosmicon/_Map Compendicon.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -128,7 +128,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Sensys Codification"
+              "title": "_Map Compendicon"
             }
           }
         ],
@@ -164,7 +164,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "chronosys",
+                "query": "Chuhala",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -185,8 +185,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -287,8 +286,16 @@
   },
   "active": "08bdf30e74457b78",
   "lastOpenFiles": [
-    "Lateen Sail.md",
     "An Overview of Myndhre/The Planet.md",
+    "Myndhre Omnicon/Esotericon/Ganrao (finalized)/Ganrao Tenets.md",
+    "Myndhre Omnicon/Geographicon/Chuhala/~$huhala.docx",
+    "Myndhre Omnicon/Esotericon/Ganrao (finalized)/0 - Ganrao Compendicon.md",
+    "output/0 - Ganrao Compendicon.md",
+    "Myndhre Omnicon/Lexicon/Kurshai/Formal Lexicon.md",
+    "Temp/Qhalaaran Terms.md",
+    "Myndhre Omnicon/Biologicon/Regions/Tathshar Region (South West)/Races/Sudarans/Jodori and Hodori.md",
+    "000 - Noetics Primer/Sensys Codification.md",
+    "Lateen Sail.md",
     "Chat Offloads/~$om a previous conversation with another instance.docx",
     "Myndhre Omnicon/Biologicon/Regions/Tathshar Region (South West)/Yanamandara West Region/Eshri.pdf",
     "Myndhre Omnicon/Biologicon/Regions/Tathshar Region (South West)/Tathshar Demesnes.md",
@@ -311,21 +318,13 @@
     "Myndhre Omnicon/Theologicon/Ythrisism.md",
     "Myndhre Omnicon/Cosmicon/The Sheryhar System/The Moons/The Moons.md",
     "Myndhre Omnicon/Myndhre_mentions_list.md",
-    "Myndhre Omnicon/Geographicon/Locations/Dentonveld Academy.md",
-    "Temp/Qhalaaran Terms.md",
-    "An Overview of Myndhre/The Star System.md",
-    "Myndhre Omnicon/Geographicon/Chuhala/House Nerul.md",
     "Myndhre Omnicon/Horologicon/~$Whrun2024.xlsx",
     "Myndhre Omnicon/Geographicon/Maps/Myndhre Equi.afdesign~lock~",
-    "Books Era/Lateen Sail/Lateen Sail.md",
-    "Myndhre Omnicon/Geographicon/Chuhala/Chuhalan Flora and Fauna.md",
-    "Myndhre Omnicon/Geographicon/Chuhala/**THE CHUHALAN SYSTEMIC COLLAPSE MODEL**.md",
     "Myndhre Omnicon/Geographicon/Chuhala/~$yn of Chuhala.docx",
     "000 - Noetics Primer/~$Myndhrematics.xlsx",
     "Myndhre Omnicon/Geographicon/Chuhala/~$Chuhala.xlsx",
     "Agkhaath Zhalshóm.png",
     "Myndhre Omnicon/Geographicon/Myndhre Geologic History.pdf",
-    "Myndhre Omnicon/Geographicon/Maps/Aledendra, Talmatagwa.afdesign~lock~",
     "Myndhre Omnicon/Geographicon/Chuhala/Nerul Family copy.png",
     "Myndhre Omnicon/Geographicon/Chuhala/Fasi-Jasu Relationships.svg",
     "Myndhre Omnicon/Geographicon/Chuhala/Fasi-Daru Relationships.png",
